@@ -1,12 +1,9 @@
-// Example file with intentional linting violations to demonstrate the lint workflow
+// Example file demonstrating the lint workflow with all rules satisfied
 
-var unusedVariable = "this variable is never used"
-const greeting = "hello world"
+const greeting = 'hello world';
 
 function sayHello(name) {
-    var unusedInner = 42
-    console.log("Greeting: " + greeting)
-    return "Hi, " + name
+    return 'Hi, ' + name + '. ' + greeting;
 }
 
-sayHello("world")
+sayHello('world');
